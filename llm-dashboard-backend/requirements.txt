@@ -1,0 +1,27 @@
+# FastAPI and ASGI server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# SQL Database dependencies
+sqlalchemy[asyncio]==2.0.23
+aiomysql==0.2.0
+mysql-connector-python==8.2.0
+alembic==1.13.1
+
+# Data validation and serialization
+pydantic==2.5.0
+
+# Environment variable management
+python-dotenv==1.0.0
+
+# Password hashing and JWT (for user management)
+bcrypt==4.1.2
+passlib[bcrypt]==1.7.4
+PyJWT==2.8.0
+
+# HTTP client for testing (optional)
+httpx==0.25.2
+
+# Development dependencies (optional)
+pytest==7.4.3
+pytest-asyncio==0.21.1
